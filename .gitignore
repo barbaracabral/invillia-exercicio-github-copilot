@@ -46,4 +46,71 @@ ehthumbs.db
 Thumbs.db
 .actrc*
 
+# Byte-compiled / optimized / DLLs
 __pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+*.egg-info/
+.installed.cfg
+pip-wheel-metadata/
+wheelhouse/
+
+# Virtual environments
+.env
+.venv
+venv/
+ENV/
+env/
+env.bak/
+virtualenv/
+
+# Test / coverage / caches
+.pytest_cache/
+.coverage
+.coverage.*
+.cache
+htmlcov/
+
+# Type checkers / analysis caches
+.mypy_cache/
+.pytype/
+.pyre/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Django / local data
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+instance/
+
+# Sphinx / docs
+docs/_build/
+
+# Cython debug
+cython_debug/
+
+# IDEs / editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

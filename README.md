@@ -61,7 +61,7 @@ Neste exercício, você irá:
 
 ---
 
-## Executando os Testes
+## Executando os Testes em Javascript
 
 ### Pré-requisitos
 - Node.js instalado (versão LTS recomendada)
@@ -152,6 +152,48 @@ npm test -- -t "nome do teste"
 # Modo watch (re-executa ao salvar)
 npm test -- --watch
 ```
+
+---
+
+## Executando os testes (Python / macOS)
+
+Passos rápidos:
+
+1. Criar e ativar um ambiente virtual (opcional, recomendado)
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+2. Instalar dependências de teste
+```bash
+pip install --upgrade pip pytest
+```
+
+3. Ir para a raiz do projeto e rodar todos os testes
+```bash
+cd /Users/barbara.conceicao/Code/GithubCopilot/invillia-exercicio-github-copilot
+pytest
+```
+
+Comandos úteis:
+- Rodar com saída curta: `pytest -q`
+- Rodar um arquivo de testes específico: `pytest tests/test_binary_search_class.py -q`
+- Rodar um teste específico dentro de um arquivo:
+  `pytest tests/test_binary_search_class.py::test_search_found -q`
+- Rodar testes que casa com um termo: `pytest -k search`
+
+Se os testes não forem descobertos:
+- Confirme nomes seguem o padrão `test_*.py` e funções começam com `test_`.
+- Se não houver `tests/conftest.py` configurando o PYTHONPATH, exporte manualmente:
+```bash
+PYTHONPATH=src pytest
+```
+
+Dica VS Code:
+- Abra a aba "Testing", selecione o interpreter correto (mesmo ambiente onde instalou pytest) e clique em "Run Tests".
+- Se necessário, instale a extensão Python da Microsoft e reinicie o VS Code.
+// ...existing code...
 
 ---
 
